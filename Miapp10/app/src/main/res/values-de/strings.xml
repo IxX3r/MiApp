@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">MeineApp</string>
+    <string name="welcome">Willkommen bei MeineApp</string>
+    <string name="android_mascot">Android-Maskottchen</string>
+    <string name="enter">Eintreten</string>
+</resources>

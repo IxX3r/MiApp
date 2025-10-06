@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MiApp</string>
+    <string name="welcome">Bienvenido a MiApp</string>
+    <string name="android_mascot">Mascota Android</string>
+    <string name="enter" translatable="false">Entrar</string>
+</resources>
+
